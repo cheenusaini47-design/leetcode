@@ -259,6 +259,7 @@
 | [0071-simplify-path](https://github.com/cheenusaini47-design/leetcode/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/cheenusaini47-design/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/cheenusaini47-design/leetcode/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/cheenusaini47-design/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/cheenusaini47-design/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/cheenusaini47-design/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0682-baseball-game](https://github.com/cheenusaini47-design/leetcode/tree/master/0682-baseball-game) |
@@ -385,6 +386,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/cheenusaini47-design/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/cheenusaini47-design/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/cheenusaini47-design/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/cheenusaini47-design/leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
